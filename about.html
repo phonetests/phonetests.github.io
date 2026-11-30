@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>About Us - Phone Test</title>
+<meta name="description" content="About Phone Test — a free tool with 21 phone tests for screen, touch, speakers, microphone, camera, battery and sensors, right in your browser.">
+<link rel="canonical" href="https://phonetests.github.io/about.html">
+<link rel="stylesheet" href="styles.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📱</text></svg>">
+</head>
+<body>
+<header class="site">
+  <div class="wrap">
+    <a class="logo" href="https://phonetests.github.io/"><span class="mark">📱</span>Phone<b> Test</b></a>
+    <button type="button" class="menu-btn" id="menuBtn" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    <nav class="main">
+      <a href="https://phonetests.github.io/">Home</a>
+      <a href="about.html" class="active">About Us</a>
+      <a href="contact.html">Contact</a>
+      <a href="privacy-policy.html">Privacy Policy</a>
+    </nav>
+  </div>
+</header>
+<main class="wrap">
+  <div class="page">
+    <h1>About Us</h1>
+    <p>Phone Test is a free web tool with one job: tell you whether your phone actually works the way it should — screen, touch, speakers, microphone, camera, battery, GPS and sensors, all in one place.</p>
+    <p>That question comes up more often than people think. A new phone can arrive with a dead pixel you only notice a week later. A used phone can hide a weak speaker, a touch dead zone in one corner, or a battery that has lost a fifth of its health. And a phone that was dropped once can have a camera that still opens but no longer focuses. None of these show up on a spec sheet — you have to test the phone itself. This tool gives you 21 ways to do that, with nothing to install.</p>
+    <p>That is why we built it for the browser. Open the page, tap Start Test, and the checks run one after another in fullscreen — no app, no download, no account. It works on phones, tablets, laptops and desktops, because every one of them has a browser.</p>
+    <h2>What the tool does</h2>
+    <ul>
+      <li><strong>21 phone tests</strong> — compass, level, screen, white screen, dead pixels, refresh rate, touch, microphone, speakers, headphones, camera, sensors, GPS, vibration, battery, stress test, NFC and device info.</li>
+      <li><strong>Guided whole-phone passes</strong> — a used-phone check that runs everything and ends with a full report, plus iPhone and Android passes that run only what each browser can do.</li>
+      <li><strong>Real readings, honest limits</strong> — refresh rate is measured live, GPS shows a real fix and accuracy, and anything a browser cannot do is marked as skipped with the reason shown. The battery test never invents a number: on iPhone, where no website can read battery data, it shows the exact steps in Settings instead.</li>
+      <li><strong>Results summary</strong> — mark each test "Looks good" or "Problem found" and get a summary at the end, with a button to re-run just the failed tests.</li>
+    </ul>
+    <h2>Who we are</h2>
+    <p>We also run the <a href="https://speakercleaners.github.io/" target="_blank" rel="noopener">SpeakerCleaners</a> tool, the <a href="https://whitescreentest.github.io/" target="_blank" rel="noopener">White Screen</a> test, the <a href="https://phonescreenresolution.github.io/" target="_blank" rel="noopener">Phone Screen Resolution</a> tool and the <a href="https://phonescreentest.github.io/" target="_blank" rel="noopener">Phone Screen Test</a>. Phone Test is our fifth free tool — same idea, wider question: instead of checking one part of the phone, it checks the whole thing.</p>
+    <h2>Our promise</h2>
+    <p>The tool is free and will stay free. There are no accounts, no subscriptions, no locked features and no downloads. We do not collect your data — every test runs on your own device, in your browser, and nothing leaves it.</p>
+    <p>If the tool helped you check a new phone — or catch a problem before a return window closed — share it with someone shopping for their next phone.</p>
+    <p><a href="https://phonetests.github.io/">&larr; Back to the phone test</a></p>
+  </div>
+</main>
+<footer class="site">
+  <div class="wrap">
+    <span>© 2026 Phone Test — Free phone diagnostic tool.</span>
+    <nav>
+      <a href="https://phonetests.github.io/">Home</a>
+      <a href="about.html">About Us</a>
+      <a href="contact.html">Contact</a>
+      <a href="privacy-policy.html">Privacy Policy</a>
+    </nav>
+  </div>
+</footer>
+<script>
+(function () {
+  var menuBtn = document.getElementById('menuBtn');
+  var mainNav = document.querySelector('nav.main');
+  if (menuBtn && mainNav) {
+    menuBtn.addEventListener('click', function () {
+      var open = mainNav.classList.toggle('open');
+      menuBtn.classList.toggle('open', open);
+      menuBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+    mainNav.querySelectorAll('a').forEach(function (a) {
+      a.addEventListener('click', function () {
+        mainNav.classList.remove('open');
+        menuBtn.classList.remove('open');
+        menuBtn.setAttribute('aria-expanded', 'false');
+      });
+    });
+  }
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Phone Test - Check Screen, Speakers, Microphone &amp; Battery (Free)</title>
+<meta name="description" content="Free phone test — check your screen, touch, speakers, microphone, camera, battery and sensors in your browser. No app, no download, no sign-up.">
+<meta name="keywords" content="phone test, test my phone, check my phone, phone diagnostic, screen test, speaker test, microphone test, battery test, touch test, dead pixel test">
+<link rel="canonical" href="https://phonetests.github.io/">
+<meta property="og:title" content="Phone Test - Check Screen, Speakers, Microphone &amp; Battery (Free)">
+<meta property="og:description" content="21 free phone tests in your browser — screen, touch, speakers, microphone, camera, battery, sensors and more. No app, no sign-up.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://phonetests.github.io/">
+<link rel="stylesheet" href="styles.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📱</text></svg>">
+</head>
+<body>
+<header class="site">
+  <div class="wrap">
+    <a class="logo" href="https://phonetests.github.io/"><span class="mark">📱</span>Phone<b> Test</b></a>
+    <button type="button" class="menu-btn" id="menuBtn" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    <nav class="main">
+      <a href="https://phonetests.github.io/" class="active">Home</a>
+      <a href="about.html">About Us</a>
+      <a href="contact.html">Contact</a>
+      <a href="privacy-policy.html">Privacy Policy</a>
+    </nav>
+  </div>
+</header>
+<main class="wrap">
+  <div class="hero">
+    <h1>Phone <span>Test</span></h1>
+    <p class="lede">Put your whole phone through its paces in a couple of minutes — screen, touch, speakers, microphone, camera, battery, GPS and sensors. Free, and everything runs right here in your browser.</p>
+    <div class="top-actions">
+      <button type="button" class="pt-start" id="ptStartBtn">&#9654; Start Test</button>
+    </div>
+    <p class="top-note">Start Test runs all 21 checks one after another in fullscreen. Or tap any single test below to run just that one.</p>
+  </div>
+
+  <section class="pt-grid-section" id="all-tests">
+    <h2>All phone tests</h2>
+    <p class="intro">Every test below runs on its own — tap any card to start just that check. Tests that need a sensor or permission will ask first, and anything your browser cannot do is marked as skipped, never guessed.</p>
+    <div class="pt-grid">
+      <button type="button" class="pt-card" data-test="compass"><span class="pt-ico">🧭</span><span class="pt-name">Compass</span><span class="pt-desc">Live heading in degrees from your device compass, with a turning dial.</span><span class="pt-run">Run test →</span></button>
+      <button type="button" class="pt-card" data-test="level"><span class="pt-ico">📐</span><span class="pt-name">Level</span><span class="pt-desc">A bubble level that follows how you tilt the phone, with the angle in degrees.</span><span class="pt-run">Run test →</span></button>
+      <button type="button" class="pt-card" data-test="screen-test"><span class="pt-ico">🖥️</span><span class="pt-name">Screen test</span><span class="pt-desc">Solid colours, gradients and uniformity slides to judge your display.</span><span class="pt-run">Run test →</span></button>
+      <button type="button" class="pt-card" data-test="white-screen"><span class="pt-ico">⬜</span><span class="pt-name">White screen</span><span class="pt-desc">Full-screen white, black or any colour you pick — check brightness and tint.</span><span class="pt-run">Run test →</span></button>
+      <button type="button" class="pt-card" data-test="dead-pixels"><span class="pt-ico">🔲</span><span class="pt-name">Dead pixels</span><span class="pt-desc">Pure colour fills, one after another, so stuck or dead pixels stand out.</span><span class="pt-run">Run test →</span></button>
+      <button type="button" class="pt-card" data-test="refresh-rate"><span class="pt-ico">📈</span><span class="pt-name">Refresh rate</span><span class="pt-desc">Measures your display speed in real time — around 60, 90 or 120 Hz.</span><span class="pt-run">Run test →</span></button>
+      <button type="button" class="pt-card" data-test="touch-screen"><span class="pt-ico">👆</span><span class="pt-name">Touch screen</span><span class="pt-desc">Swipe the whole grid to find dead touch zones, with live multi-touch count.</span><span class="pt-run">Run test →</span></button>
+      <button type="button" class="pt-card" data-test="microphone"><span class="pt-ico">🎙️</span><span class="pt-name">Microphone</span><span class="pt-desc">Live input level, plus record a short clip and play it back to hear it.</span><span class="pt-run">Run test →</span></button>
+      <button type="button" class="pt-card" data-test="speakers"><span class="pt-ico">🔊</span><span class="pt-name">Speakers</span><span class="pt-desc">Left, right, both and a frequency sweep, plus a low rattle check.</span><span class="pt-run">Run test →</span></button>
+      <button type="button" class="pt-card" data-test="headphones"><span class="pt-ico">🎧</span><span class="pt-name">Headphones</span><span class="pt-desc">Left-ear and right-ear tones, and a phase check for channel problems.</span><span class="pt-run">Run test →</span></button>
+      <button type="button" class="pt-card" data-test="camera"><span class="pt-ico">📷</span><span class="pt-name">Camera</span><span class="pt-desc">Live preview from every lens, with resolution and the flashlight where supported.</span><span class="pt-run">Run test →</span></button>
+      <button type="button" class="pt-card" data-test="sensors"><span class="pt-ico">🎯</span><span class="pt-name">Sensors</span><span class="pt-desc">Live accelerometer and gyroscope readings as you move the phone.</span><span class="pt-run">Run test →</span></button>
+      <button type="button" class="pt-card" data-test="gps"><span class="pt-ico">📍</span><span class="pt-name">GPS</span><span class="pt-desc">How fast your phone finds its position, and how accurate the fix is.</span><span class="pt-run">Run test →</span></button>
+      <button type="button" class="pt-card" data-test="vibration"><span class="pt-ico">📳</span><span class="pt-name">Vibration</span><span class="pt-desc">Short, long and pattern buzzes to feel whether the vibration motor works.</span><span class="pt-run">Run test →</span></button>
+      <button type="button" class="pt-card" data-test="battery"><span class="pt-ico">🔋</span><span class="pt-name">Battery</span><span class="pt-desc">Charge level and charging state — or a guide when the browser hides it.</span><span class="pt-run">Run test →</span></button>
+      <button type="button" class="pt-card" data-test="stress-test"><span class="pt-ico">⚡</span><span class="pt-name">Stress test</span><span class="pt-desc">A short processor benchmark in two rounds, watching for throttling.</span><span class="pt-run">Run test →</span></button>
+      <button type="button" class="pt-card pt-card-group" data-group="used-phone-check"><span class="pt-ico">✅</span><span class="pt-name">Used phone check</span><span class="pt-desc">Every test in one run, finished with a full report — ideal before buying used.</span><span class="pt-run">Run all tests + report →</span></button>
+      <button type="button" class="pt-card pt-card-group" data-group="iphone-test"><span class="pt-ico">🍏</span><span class="pt-name">iPhone test</span><span class="pt-desc">Only the checks Safari can actually run on an iPhone, in one guided pass.</span><span class="pt-run">Run iPhone checks →</span></button>
+      <button type="button" class="pt-card pt-card-group" data-group="android-test"><span class="pt-ico">🤖</span><span class="pt-name">Android test</span><span class="pt-desc">The full set of checks Chrome can run on an Android phone, in one pass.</span><span class="pt-run">Run Android checks →</span></button>
+      <button type="button" class="pt-card" data-test="nfc"><span class="pt-ico">📶</span><span class="pt-name">NFC</span><span class="pt-desc">Hold a card or tag near the phone and read what it contains.</span><span class="pt-run">Run test →</span></button>
+      <button type="button" class="pt-card" data-test="device-info"><span class="pt-ico">💻</span><span class="pt-name">Device info</span><span class="pt-desc">Screen size, processor cores, graphics, memory and browser, in one list.</span><span class="pt-run">Run test →</span></button>
+    </div>
+  </section>
+
+  <section class="pt-info">
+    <h2>What is a phone test?</h2>
+    <p>A phone test is a hands-on check of everything inside your phone that you cannot see. Instead of trusting a spec sheet, you run each part — the display, the touch layer, the speakers, the microphone, the camera, the battery and the motion sensors — and watch it work in front of you. A new phone can arrive with a dead pixel you only notice a week later, and a used phone can hide a weak speaker or a touch dead zone in one corner. A proper phone test finds those problems while you still have time to act on them.</p>
+
+    <h2>How to test your phone</h2>
+    <ol>
+      <li><strong>Tap "Start Test"</strong> — all 21 checks run one after another in fullscreen. Each one shows you what to look, listen or feel for, then you tap "Looks good", "Problem found" or "Skip" to move on.</li>
+      <li><strong>Or run one test at a time</strong> — tap any card below. Useful when you only care about one thing, like the microphone or the battery.</li>
+      <li><strong>Allow access when asked</strong> — the camera, microphone, GPS and motion sensors need your permission first. Nothing is recorded or uploaded; it all stays on your device.</li>
+      <li><strong>Read your report</strong> — at the end you get a summary of every check, and you can re-run just the ones that failed.</li>
+    </ol>
+
+    <h2>What does it check?</h2>
+    <ul>
+      <li><strong>Display</strong> — colours, gradients, uniformity, dead and stuck pixels, and a full-screen white test.</li>
+      <li><strong>Touch and motion</strong> — touch coverage and multi-touch, refresh rate, compass, level and motion sensors.</li>
+      <li><strong>Sound</strong> — speakers left and right with a sweep, headphones with a channel and phase check, and the microphone with record and playback.</li>
+      <li><strong>Camera, GPS and battery</strong> — every lens with resolution and flashlight, how fast GPS locks on, and charge level and charging state.</li>
+      <li><strong>Whole-phone checks</strong> — a stress benchmark, a used-phone check with a full report, and iPhone and Android passes that run only what each browser can do.</li>
+    </ul>
+
+    <h2>Frequently asked questions</h2>
+    <details><summary>Is this phone test free?</summary>
+    <p>Yes, completely free. All 21 tests run in your browser with no limits, no account and no app to install.</p></details>
+    <details><summary>Do I need to install an app?</summary>
+    <p>No. Everything runs on this page in any modern browser on a phone, tablet, laptop or desktop. Nothing is uploaded or stored.</p></details>
+    <details><summary>Does it work on iPhone and Android?</summary>
+    <p>Yes. The iPhone test runs only the checks Safari can do, and the Android test runs the full set Chrome can do. A few things are browser limits, not faults in your phone — for example, no website can read battery data on iPhone, and NFC reading needs Chrome on Android.</p></details>
+    <details><summary>Can it find a dead pixel?</summary>
+    <p>Yes. The dead pixel test fills the screen with pure colours one after another. A dead pixel stays black on every colour; a stuck pixel stays lit in one colour. Look closely at the whole screen, edges included.</p></details>
+    <details><summary>Why does the battery test show a guide on my iPhone?</summary>
+    <p>Because Safari on iPhone does not share battery data with any website — no site can read your battery level or health there. The test shows you the exact steps in Settings instead, and never invents a number.</p></details>
+    <details><summary>Is my data private?</summary>
+    <p>Yes. Every test runs on your own device in your browser. Your location, camera, microphone and sensor readings are shown to you only and never leave the page. See the Privacy Policy for the full picture.</p></details>
+  </section>
+</main>
+<footer class="site">
+  <div class="wrap">
+    <span>© 2026 Phone Test — Free phone diagnostic tool.</span>
+    <nav>
+      <a href="https://phonetests.github.io/">Home</a>
+      <a href="about.html">About Us</a>
+      <a href="contact.html">Contact</a>
+      <a href="privacy-policy.html">Privacy Policy</a>
+    </nav>
+  </div>
+</footer>
+
+<!-- Fullscreen test runner -->
+<div id="ptRunner" class="pt-runner hidden" aria-hidden="true">
+  <div class="pt-runner-top">
+    <span class="chip" id="ptProgress">Test 1 of 21</span>
+    <span class="tname" id="ptRunnerName"></span>
+    <button type="button" class="pt-exit" id="ptExitBtn" aria-label="Exit test">✕</button>
+  </div>
+  <div id="ptStage" class="pt-stage" role="region" aria-label="Test display area"></div>
+  <div class="pt-bottombar" id="ptBottombar">
+    <button type="button" class="pt-rbtn" id="ptPrevBtn">← Previous</button>
+    <button type="button" class="pt-rbtn bad" id="ptProblemBtn">⚠ Problem found</button>
+    <button type="button" class="pt-rbtn good" id="ptGoodBtn">✓ Looks good</button>
+    <button type="button" class="pt-rbtn" id="ptSkipBtn">Skip</button>
+    <button type="button" class="pt-rbtn" id="ptNextBtn">Next →</button>
+  </div>
+</div>
+<button type="button" class="pt-show-bars" id="ptShowBars">Show controls</button>
+
+<!-- Exit confirmation -->
+<div id="ptExitModal" class="pt-modal-overlay hidden">
+  <div class="pt-modal" role="dialog" aria-modal="true" aria-labelledby="ptExitTitle">
+    <h3 id="ptExitTitle">Exit this test?</h3>
+    <p>Your progress on the remaining tests will be lost.</p>
+    <div class="pt-modal-actions">
+      <button type="button" class="pt-btn ghost" id="ptExitCancelBtn">Keep testing</button>
+      <button type="button" class="pt-btn" id="ptExitConfirmBtn">Exit</button>
+    </div>
+  </div>
+</div>
+
+<!-- Results screen -->
+<div id="ptResults" class="pt-results hidden" aria-hidden="true">
+  <div class="pt-results-inner">
+    <h2 id="ptResultsTitle">Your results</h2>
+    <p class="sub" id="ptResultsSub">Here is how your phone performed across the tests you ran.</p>
+    <div class="pt-summary" id="ptSummary"></div>
+    <div id="ptResultsList"></div>
+    <div class="pt-results-actions">
+      <button type="button" class="pt-btn ghost" id="ptAgainBtn">Test again</button>
+      <button type="button" class="pt-btn" id="ptFailedBtn">Run failed tests</button>
+      <button type="button" class="pt-btn" id="ptCloseBtn">Close</button>
+    </div>
+  </div>
+</div>
+
+<script>
+/* Header menu: hamburger toggle (same behaviour as our other sites). */
+(function () {
+  var menuBtn = document.getElementById('menuBtn');
+  var mainNav = document.querySelector('nav.main');
+  if (menuBtn && mainNav) {
+    menuBtn.addEventListener('click', function () {
+      var open = mainNav.classList.toggle('open');
+      menuBtn.classList.toggle('open', open);
+      menuBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+    mainNav.querySelectorAll('a').forEach(function (a) {
+      a.addEventListener('click', function () {
+        mainNav.classList.remove('open');
+        menuBtn.classList.remove('open');
+        menuBtn.setAttribute('aria-expanded', 'false');
+      });
+    });
+  }
+})();
+</script>
+<script src="app.js"></script>
+</body>
+</html>
