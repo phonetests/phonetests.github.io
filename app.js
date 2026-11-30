@@ -82,10 +82,10 @@
   }
 
   /* ---------- test registry ---------- */
-  var BASE_ORDER = ["compass", "level", "screen-test", "white-screen",
+  var BASE_ORDER = ["screen-test", "white-screen",
     "dead-pixels", "refresh-rate", "touch-screen", "microphone",
     "speakers", "headphones", "camera", "sensors", "gps", "vibration",
-    "battery", "stress-test", "nfc", "device-info"];
+    "battery", "stress-test", "nfc", "device-info", "compass", "level"];
   var TESTS = {};
   function def(id, name, run) { TESTS[id] = { name: name, run: run }; }
   var GROUPS = {
